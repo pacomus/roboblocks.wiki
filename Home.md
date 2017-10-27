@@ -1,6 +1,6 @@
 Welcome to the roboblocks-pacomus wiki!
 
-Visualino blocks defined in current version:
+Complete list of Visualino blocks defined in current version:
 
 * Functions:
   * ![function without return](http://www.iesherminioalmendros.es/visualino/func_01.jpg)
